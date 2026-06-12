@@ -1,0 +1,51 @@
+module RedBullModule
+{
+    imports
+    {
+        Base
+    }
+
+    item RedBullEmptyCan
+    {
+        DisplayCategory = Junk,
+        Weight	=	0.1,
+        Type	=	Normal,
+        DisplayName	=	Empty Red Bull Can,
+        Icon	=	RedBullIcon,
+        MetalValue = 10,
+        WorldStaticModel = PopCanDiet,
+    }
+
+    item RedBullCan
+    {
+        Type = Food,
+        DisplayName = Red Bull,
+        DisplayCategory = Food,
+        Icon = RedBullIcon,
+        Weight = 0.3,
+        UseDelta = 1,
+        UseCount = 1,
+        
+        FoodType = SoftDrink,
+        CantBeFrozen = TRUE,
+        EatType = popcan,
+        Packaged = TRUE,
+        ReplaceOnUse = RedBullModule.RedBullEmptyCan,
+        
+        HungerChange = -5,
+        ThirstChange = -30,
+        UnhappyChange = -15,
+        Calories = 110,
+        Carbohydrates = 28,
+        Lipids = 0,
+        Proteins = 0,
+        
+        FatigueChange = -50,
+        
+        CustomContextMenu = Drink,
+        CustomEatSound = DrinkingFromCan,
+		StaticModel = PopCanDiet,
+		WorldStaticModel = PopCanDiet,
+        Tags = HasMetal,
+    }
+}
